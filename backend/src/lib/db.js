@@ -7,6 +7,7 @@ export const connectDB = async () => {
     if (!ENV.DB_URL) {
       throw new Error("DB_URL is not defined in environment variables");
     }
+    console.log("Connecting to:", ENV.DB_URL.replace(/:([^@]+)@/, ':****@'));
     const conn = await mongoose.connect(ENV.DB_URL);
     console.log("✅ Connected to MongoDB:", conn.connection.host);
   } catch (error) {
