@@ -1,12 +1,12 @@
 {
   "rewrites": [
     {
-      "source": "/__clerk/:path*",
-      "destination": "https://api.clerk.com/:path*"
+      "source": "/__clerk/npm/@clerk/:path*",
+      "destination": "https://npm.clerk.com/@clerk/:path*"
     },
     {
-      "source": "/npm/@clerk/:path*",
-      "destination": "https://npm.clerk.com/@clerk/:path*"
+      "source": "/__clerk/:path*",
+      "destination": "https://api.clerk.com/:path*"
     },
     {
       "source": "/(.*)",
