@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/__clerk/:path*",
+      "destination": "https://api.clerk.com/:path*"
+    },
+    {
+      "source": "/npm/@clerk/:path*",
+      "destination": "https://npm.clerk.com/@clerk/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
