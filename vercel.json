@@ -1,8 +1,8 @@
 {
   "rewrites": [
     {
-      "source": "/__clerk/npm/@clerk/:path*",
-      "destination": "https://npm.clerk.com/@clerk/:path*"
+      "source": "/__clerk/npm/:path*",
+      "destination": "https://npm.clerk.com/:path*"
     },
     {
       "source": "/__clerk/:path*",
